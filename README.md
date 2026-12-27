@@ -177,30 +177,10 @@ This room was a fantastic deep dive into “Hack and Forget” attacks on Linux.
 
 By learning to spot these TTPs, you’re not just identifying an attack; you’re understanding the attacker’s playbook.
 
-## ☕ A Note from Me
-
-Hi, I’m Furkan. In this post, I tried to guide you through a comprehensive investigation into detecting “Hack and Forget” attacks and cryptominers on Linux, emphasizing how to use various log sources and tools to uncover attacker TTPs. I hope our collaborative investigation was a helpful walkthrough of a real-world scenario.
-
-If you’d like to read more content about cybersecurity, tutorials, or technical reflections, feel free to follow me on Medium:
-
-📚 More articles here: medium.com/@furkanctiner
-
-If this content brought you value and you’d like to support me, you can buy me a coffee:
-
-➡️ buymeacoffee.com/furkanctinn
-
-Thanks for reading! 🙏
-
-## Original Source and Attribution
-
-Original Author: Furkanctiner
-
-Original Documentation: https://medium.com/@furkanctiner/hunting-the-hidden-a-soc-analysts-guide-to-linux-threat-detection-2-%EF%B8%8F-%EF%B8%8F-4cf2c549f235
-
 ## Attribution
-
 A huge credit to Furkanctiner for creating the original documentation featured in this repository!
-
-I have completed this learning path myself and am sharing these materials here as evidence of my course completion and to track my personal learning journey.
+I have completed this learning path myself and am sharing these materials here as evidence
+of my course completion and to track my personal learning journey.
+Thanks for reading 
 
 Thanks for reading.
